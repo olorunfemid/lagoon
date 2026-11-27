@@ -1542,6 +1542,20 @@
       "latitude": 6.5244,
       "longitude": 3.3792,
       "timestamp": "2026-11-27T18:50:46.606Z"
+    },
+    {
+      "id": "fca8349f-d7a0-4d83-ad7a-a01736deca4a",
+      "citizenId": "487e562a-ee7a-47aa-bc09-8246b64e4971",
+      "latitude": 6.5244,
+      "longitude": 3.3792,
+      "timestamp": "2026-11-27T19:24:41.669Z"
+    },
+    {
+      "id": "bdf96f46-7d4d-459e-94dc-8f3b70d92986",
+      "citizenId": "487e562a-ee7a-47aa-bc09-8246b64e4971",
+      "latitude": 6.5244,
+      "longitude": 3.3792,
+      "timestamp": "2026-11-27T19:26:35.313Z"
     }
   ],
   "applications": [
