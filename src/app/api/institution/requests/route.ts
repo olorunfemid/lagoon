@@ -1,10 +1,7 @@
 import { NextResponse } from "next/server";
 import fs from "node:fs";
-import path from "node:path";
 import { batchLookupLagIds } from "@/lib/lag-id";
-import type { ConsentGrant } from "@/lib/db";
-
-const DB_PATH = path.join(process.cwd(), "data", "db.json");
+import { DB_PATH, type ConsentGrant } from "@/lib/db";
 
 export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);

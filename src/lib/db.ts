@@ -123,7 +123,10 @@ interface DbShape {
   students: StudentRecord[];
 }
 
-const DB_PATH = path.join(process.cwd(), "data", "db.json");
+export const DB_PATH =
+  process.env.VERCEL || process.env.NODE_ENV === "production"
+    ? path.join("/tmp", "lagoon-db.json")
+    : path.join(process.cwd(), "data", "db.json");
 
 function ensureDb(): DbShape {
   const dir = path.dirname(DB_PATH);

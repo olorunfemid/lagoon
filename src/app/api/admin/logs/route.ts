@@ -1,8 +1,6 @@
 import { NextResponse } from "next/server";
 import fs from "node:fs";
-import path from "node:path";
-
-const DB_PATH = path.join(process.cwd(), "data", "db.json");
+import { DB_PATH } from "@/lib/db";
 
 export async function GET() {
   if (!fs.existsSync(DB_PATH)) {
